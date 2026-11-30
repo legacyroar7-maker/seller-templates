@@ -20,8 +20,9 @@ All examples use a made-up demo brand (Fernmoor). Swap in your own products.
 13. [Etsy shop About and announcement template](#13-etsy-shop-about-and-announcement-template)
 14. [Depop and Vinted offer and bundle message templates](#14-depop-and-vinted-offer-and-bundle-message-templates)
 15. [Shopify size chart template for clothing](#15-shopify-size-chart-template-for-clothing)
+16. [eBay condition and returns notes for used items](#16-ebay-condition-and-returns-notes-for-used-items)
 
-More templates are coming soon: eBay condition notes for used items, Vinted and Depop measurement guide for clothing.
+More templates are coming soon: Etsy and Shopify gift guide collection checklist, Vinted and Depop measurement guide for clothing.
 
 ---
 
@@ -1155,6 +1156,113 @@ The snippet uses inline styles, so it looks the same in most themes. On a phone,
 - **Hiding the chart.** Put the link next to the size picker, not at the bottom of the page.
 
 A clear size chart helps buyers pick the right size. It does not guarantee fewer returns or more sales.
+
+---
+
+## 16. eBay condition and returns notes for used items
+
+**File:** [ebay-used-item-condition-notes.csv](ebay-used-item-condition-notes.csv)
+
+Used items get returned when the buyer finds a flaw the listing did not show. This cheat sheet helps you pick the right condition grade, write each flaw so a buyer can picture it, photograph every flaw, and set a clear return policy. The demo is a used wool blend jacket from the made-up shop Fernmoor.
+
+### How to use it
+1. **Open** the CSV in Google Sheets (File > Import) or Excel.
+2. **Check** the item in daylight, front, back and inside out (part 2).
+3. **Write** each flaw with the flaw formula (part 3) and take one photo per flaw (part 4).
+4. **Pick** the grade and return policy, then tick every row in the **Done** column before you publish.
+
+### Pick the right condition grade
+In 2025 eBay split "Pre-owned" into 3 grades for clothing, and on some eBay sites also for shoes, bags, accessories, watches and jewellery. Use the names your listing form shows.
+
+| Condition | What it means | Demo (Fernmoor jacket) |
+|---|---|---|
+| **New with tags** | Never worn, original tags still on | No |
+| **New without tags** | Never worn, tags removed | No |
+| **New with defects** (now **New with imperfections** for clothing) | Never worn, but with a visible flaw | No |
+| **Pre-owned - Excellent** | Worn, little to no signs of wear | No, it has pilling and a pull |
+| **Pre-owned - Good** | Gently used, light wear and/or visible flaws (light pilling, small pulls, softer fabric) | **Yes** |
+| **Pre-owned - Fair** | Well used, heavy wear, visible flaws and/or missing or damaged parts | No |
+
+For every grade, eBay says flaws and wear should be **shown and described** in the listing. If you are between two grades, pick the lower one. A grade that is too high is the fastest way to an "item not as described" return.
+
+### Check the item before you write
+- Look in daylight by a window, front, back and inside out. Lamps hide marks and fading.
+- Check the weak spots: underarms, cuffs, collar, hem, pockets, lining, zip, every button and snap. For trousers, also the seat and inner thighs.
+- Run your hand over the fabric. You feel pilling and pulls before you see them.
+- Check the size label and care label are readable, and smell the item.
+- Clean it first, as the care label says. A clean item shows its true condition.
+
+### Write each flaw so buyers can picture it
+**Flaw formula:** what it is + where it is + size + how easy to see + photo number.
+
+| Weak note | Clear note |
+|---|---|
+| Minor signs of wear | Light pilling under both arms (photo 6) |
+| Small flaw on sleeve | Small pull in the wool, left cuff, about 1 cm, only seen up close (photo 7) |
+| Missing button | Spare button inside the jacket is missing. All front buttons present. (photo 8) |
+| Good used condition | Pre-owned - Good. Worn a few times. Lining has no tears or marks. |
+
+**Words buyers understand:** pilling (small fluff balls), pull or snag (a loop of thread pulled out), fading, mark, stain, hole, loose thread, missing button, broken zip tooth. Say the colour and size of a mark, for example "pale grey mark, 5 mm".
+
+**Also say what is fine.** "Lining has no tears or marks. Zip pockets work." Buyers trust a listing more when it shows you checked.
+
+### Demo condition description: Fernmoor jacket
+Paste this kind of text into the **Condition description** box (up to 1000 characters) and repeat the flaws in the item description.
+
+```
+Pre-owned - Good. Worn a few times, brushed and steamed.
+Flaws:
+1. Light pilling under both arms (photo 6).
+2. Small pull in the wool on the left cuff, about 1 cm, only seen up close (photo 7).
+3. Spare button inside the jacket is missing. All front buttons present (photo 8).
+What is fine: lining has no tears or marks, zip pockets work, labels readable, no smell.
+Measured flat: pit to pit 52 cm (20.5 in), length 68 cm (26.8 in).
+```
+
+Demo text only. Write what is true for your own item.
+
+### Photograph every flaw
+| Rule | How |
+|---|---|
+| **One close-up per flaw** | Fill the frame with the flaw, in focus, in daylight, no filter |
+| **Show where it is** | Add a wider photo, or point at the flaw with a finger |
+| **Show the size** | Put a tape measure or ruler next to it |
+| **Match the text** | Number flaw photos in the same order as your flaw list |
+| **Put them after the main photos** | Photo 1 is the whole item. Flaw photos come after the front, back and label shots |
+
+eBay lets you add up to 24 photos for free. For the full photo set, see the [Resale clothing photo checklist](#6-resale-clothing-photo-checklist).
+
+### Set a clear return policy
+| Setting | Options | Demo (Fernmoor) |
+|---|---|---|
+| **Return window** | No returns, 30 days or 60 days (some categories have 14 days) | 30 days |
+| **Return postage** | Buyer pays, or free returns (you pay) | Buyer pays for change-of-mind returns |
+| **Not as described** | Buyer can still return, even with "no returns" (eBay Money Back Guarantee). You pay the return postage. | Clear grade, flaw notes and photos |
+| **EU and UK business sellers** | Consumer buyers can usually cancel within 14 days. Check the eBay help pages for your country. | Business seller, so the 14-day rule applies |
+
+When a return comes back, check it against your flaw photos before you refund. Rules change and differ by country, so check eBay's help pages. This is not legal advice.
+
+For postage and parcel sizes, see the [eBay and Vinted shipping cheat sheet](#12-ebay-and-vinted-shipping-and-parcel-size-cheat-sheet). For item specifics, see the [eBay item specifics checklist](#3-ebay-item-specifics-checklist-for-clothing).
+
+### Quick checklist before you publish
+- [ ] Checked in daylight, front, back and inside out
+- [ ] Grade picked, and the lower one if you were unsure
+- [ ] Every flaw written with what, where, size, how easy to see
+- [ ] One close-up photo per flaw, numbered to match the text
+- [ ] What is fine is written too
+- [ ] Measurements added, laid flat
+- [ ] Return window and return postage set
+- [ ] Condition text read out loud once
+
+### Common mistakes
+- **"Excellent" for an item with pilling.** The buyer sees it on day one and opens a return.
+- **"Minor wear" with no details.** Buyers imagine the worst, or the best, and both lead to trouble.
+- **A flaw in the text but no photo.** Buyers want to see how bad it is.
+- **Hiding a flaw in the last line.** Put flaws near the top of the condition text.
+- **Thinking "no returns" means no returns.** Not as described returns are still allowed, and you pay the postage.
+- **Filters on flaw photos.** They hide marks and change colours. Use daylight, no filter.
+
+Honest condition notes help buyers know what they get. They do not guarantee no returns or more sales.
 
 ---
 
