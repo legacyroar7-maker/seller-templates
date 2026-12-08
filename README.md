@@ -21,8 +21,9 @@ All examples use a made-up demo brand (Fernmoor). Swap in your own products.
 14. [Depop and Vinted offer and bundle message templates](#14-depop-and-vinted-offer-and-bundle-message-templates)
 15. [Shopify size chart template for clothing](#15-shopify-size-chart-template-for-clothing)
 16. [eBay condition and returns notes for used items](#16-ebay-condition-and-returns-notes-for-used-items)
+17. [Etsy and Shopify gift guide collection checklist](#17-etsy-and-shopify-gift-guide-collection-checklist)
 
-More templates are coming soon: Etsy and Shopify gift guide collection checklist, Vinted and Depop measurement guide for clothing.
+More templates are coming soon: Vinted and Depop measurement guide for clothing, Shopify and Etsy variant naming checklist.
 
 ---
 
@@ -1263,6 +1264,112 @@ For postage and parcel sizes, see the [eBay and Vinted shipping cheat sheet](#12
 - **Filters on flaw photos.** They hide marks and change colours. Use daylight, no filter.
 
 Honest condition notes help buyers know what they get. They do not guarantee no returns or more sales.
+
+---
+
+## 17. Etsy and Shopify gift guide collection checklist
+
+**File:** [etsy-shopify-gift-guide-checklist.csv](etsy-shopify-gift-guide-checklist.csv)
+
+A gift guide is one page of products picked for one kind of gift buyer, like "Gifts under £30". This checklist takes you from picking products to putting the guide live on Etsy or Shopify: price bands, a short intro, a gift FAQ and photo rules. The demo is a "Gifts under £30" guide from the made-up shop Fernmoor.
+
+### How to use it
+1. **Open** the CSV in Google Sheets (File > Import) or Excel.
+2. **Plan** the guide: one buyer, one price limit, one go-live date (part 1).
+3. **Work down** the rows. Each row says where to set it on Etsy and in Shopify.
+4. **Tick** every row in the **Done** column, then check the guide on a phone.
+
+### Pick the products
+| Rule | Why |
+|---|---|
+| **8 to 20 products** | Enough to compare, short enough to scan on a phone |
+| **In stock, every variant** | A sold-out first product makes the guide look empty |
+| **Ships in time** | Processing time + carrier time must end before the gift date |
+| **Easy to give** | No exact sizes, safe colours, a nice box or bag |
+| **No more than 3 of one type** | Different ideas at each price keep buyers scrolling |
+| **Listing is ready** | Clear title, all photos, size, material and care written |
+
+### Demo: Fernmoor gifts under £30
+| Product | Price | Band | Why it fits |
+|---|---|---|---|
+| Linen tea towel, set of 2 | £12 | Under £15 | No size to guess, 4 colours |
+| Ceramic trinket dish | £11 | Under £15 | Small, easy to post, comes in a box |
+| Beeswax food wraps, set of 3 | £14 | Under £15 | Useful, light, flat parcel |
+| Soy candle, 200 g | £16 | £15 to £30 | Gift box included |
+| Stoneware mug, 350 ml | £18 | £15 to £30 | One size only, so the price is clear |
+| Mini vase, 12 cm | £22 | £15 to £30 | Pairs with the mug in photos |
+
+Demo products and prices only. Use your own.
+
+### Price bands: 4 rules
+- **Use 2 or 3 bands buyers think in.** Round numbers: Under £15, £15 to £30.
+- **Use the real price.** If a bigger size costs £34, that product does not belong in "under £30".
+- **Shopify smart collection:** use **Price is less than 30.01** (there is no "less than or equal to"). A product is added if **any** of its variants matches, so add a tag rule too (for example **Tag is gift-guide** with **Match all conditions**), or use a manual collection.
+- **Etsy:** a listing can be in **only one** shop section. You get up to 20 sections, and a name can be up to 24 characters. A "Gifts under £30" section moves listings out of their normal section, so many shops keep sections by type and add gift words to tags instead (13 tags, up to 20 characters each).
+
+### Title and intro
+**Title:** buyer + price or occasion, in plain words. Demo: **Gifts under £30**.
+
+**Intro (Shopify collection description, about 40 to 80 words):** who it is for, the price bands, one useful fact, a link to a related guide.
+
+```
+Small gifts for people who love a calm, tidy home. Every gift here is under £30,
+from linen tea towels under £15 to stoneware mugs and soy candles. Add gift wrap
+and a note at checkout. Need more ideas? See our Home gifts collection.
+```
+
+**SEO and AEO fields (Shopify):** SEO title `Gifts Under £30 for the Home | Fernmoor` (39 characters, aim for about 60 or less). Meta description `Small home gifts under £30: stoneware mugs, soy candles, linen tea towels. Gift wrap and a note at checkout.` (108 characters, aim for about 155 or less).
+
+### Gift FAQ: answer these 6 questions
+Put the answers in the collection description or an FAQ block (see [AEO FAQ block](#5-aeo-faq-block-for-product-pages)), and in your Etsy shop announcement and listing descriptions.
+
+| Question | Demo answer (Fernmoor) | Where to set it |
+|---|---|---|
+| **When is the last day to order?** | Order by [your date] for UK delivery before 25 December. | Check your carrier's dates. Never guess. |
+| **Do you gift wrap?** | Yes, £3 per order: brown paper and cotton ribbon. | Etsy: Shop Manager > Settings > Options > Offer gift wrapping (price is per order, cannot be 0, photo optional). Shopify: a gift wrap product or an app. |
+| **Can I add a note?** | Yes, add it at checkout. We write it by hand on a card. | Etsy: Settings > Options > Offer gift messages. Shopify: cart note in your theme if it has one, or an app. |
+| **Are prices in the parcel?** | No prices on the packing slip for gift orders. | Etsy removes the price from the invoice when the buyer marks the order as a gift. Shopify: edit your packing slip template. |
+| **Can you send it to someone else?** | Yes, add their address at checkout. | Both: the buyer adds the address at checkout. |
+| **Can they exchange it?** | Exchanges within 30 days of delivery, unused items only. | Your return policy. Follow the law for your country. This is not legal advice. |
+
+### Photo rules
+- **Same style for every product:** same light, same background, same angle.
+- **Photo 1 is the whole product**, clear and not cut off. Check the square crop on a phone.
+- **Add one gift photo:** the product wrapped or in its box. Only show wrap you really send.
+- **Add one size photo:** in a hand or next to a common object. Gift buyers cannot try it.
+- **Guide cover image:** 3 or 4 guide products together, with alt text in plain words.
+
+For the full shot list, see the [Product photo shot list](#8-product-photo-shot-list-for-etsy-and-shopify).
+
+### Put it live
+1. **Sort:** best-stocked, clearest picks first, with different types in the first row. Shopify: Collection > Products > Sort: Manually.
+2. **Link it:** add it to your menu (Shopify: Online Store > Navigation > Main menu) and link it from related product pages.
+3. **Check on a phone:** every link works, every price fits the band, every product is in stock.
+4. **Check each week** in busy season. Remove sold-out products.
+5. **After the season:** update the dates, then rename or hide the guide. Old dates make buyers think the shop is closed.
+
+For the rest of the collection page (filters, SEO and AEO fields, links), see the [Shopify collection page checklist](#9-shopify-collection-page-checklist).
+
+### Quick checklist before you publish
+- [ ] One buyer and one price limit
+- [ ] 8 to 20 products, all in stock, all ship in time
+- [ ] Every price (and every variant) fits its band
+- [ ] Shopify smart rule checked, or Etsy section and tags set
+- [ ] Title and 40 to 80 word intro written
+- [ ] SEO title and meta description filled in
+- [ ] Last order date, gift wrap, gift note, prices, address and exchange answered
+- [ ] Same photo style, one gift photo and one size photo
+- [ ] Guide linked from the menu and checked on a phone
+
+### Common mistakes
+- **"Gifts for everyone."** No clear buyer, so no clear picks.
+- **A £34 variant in an "under £30" guide.** Buyers feel tricked at the basket.
+- **Sold-out products at the top.** Check stock every week in busy season.
+- **No last order date.** Buyers do not risk a late gift and leave.
+- **A gift wrap promise with no photo.** Buyers want to see it.
+- **Last year's dates still live.** Update or hide the guide after the season.
+
+A clear gift guide helps buyers choose faster. It does not guarantee more visits or sales.
 
 ---
 
