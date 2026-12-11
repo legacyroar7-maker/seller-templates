@@ -22,8 +22,9 @@ All examples use a made-up demo brand (Fernmoor). Swap in your own products.
 15. [Shopify size chart template for clothing](#15-shopify-size-chart-template-for-clothing)
 16. [eBay condition and returns notes for used items](#16-ebay-condition-and-returns-notes-for-used-items)
 17. [Etsy and Shopify gift guide collection checklist](#17-etsy-and-shopify-gift-guide-collection-checklist)
+18. [Vinted and Depop measurement guide for clothing](#18-vinted-and-depop-measurement-guide-for-clothing)
 
-More templates are coming soon: Vinted and Depop measurement guide for clothing, Shopify and Etsy variant naming checklist.
+More templates are coming soon: Shopify and Etsy variant naming checklist, Vestiaire Collective listing checklist.
 
 ---
 
@@ -185,7 +186,7 @@ Then, in the description on both apps: fit, measurements in cm, fabric, how ofte
 |---|---|
 | **Category** | Pick the most exact one, all the way down. It decides which other fields you see. |
 | **Brand** | Exactly as on the label. No label? Pick the no-brand option. Never guess a famous brand. |
-| **Size** | The size on the label. Real measurements go in the description. |
+| **Size** | The size on the label. Real measurements go in the description (see the [measurement guide](#18-vinted-and-depop-measurement-guide-for-clothing)). |
 | **Condition** | Pick the closest option and read its short definition in the app. If unsure, pick the lower one. |
 | **Colour** | The main colour a buyer would call it. |
 | **Material (Vinted)** | Main fabric from the care label. |
@@ -1370,6 +1371,110 @@ For the rest of the collection page (filters, SEO and AEO fields, links), see th
 - **Last year's dates still live.** Update or hide the guide after the season.
 
 A clear gift guide helps buyers choose faster. It does not guarantee more visits or sales.
+
+---
+
+## 18. Vinted and Depop measurement guide for clothing
+
+**File:** [vinted-depop-measurement-guide.csv](vinted-depop-measurement-guide.csv)
+
+On Vinted and Depop, buyers cannot try clothes on. The size on the label is not enough: sizes differ by brand, by year and after washing. Real measurements, taken laid flat, answer "Will it fit me?" before the buyer has to ask. This guide shows what to measure for tops, jeans, dresses and skirts, how to write it, and where it goes. The demo is a pair of jeans from the made-up shop Fernmoor.
+
+### How to use it
+1. **Open** the CSV in Google Sheets (File > Import) or Excel.
+2. **Find the rows** for your item: tops and jackets (part 2), jeans and trousers (part 3), dresses and skirts (part 4).
+3. **Measure** the item laid flat and type cm in the **Your item (cm)** column. The inches column works itself out.
+4. **Copy** the numbers into your description in the format from part 5, then tick **Done**.
+
+### Lay-flat rules for every item
+- **Flat table, no folds.** Button and zip it, lay it face up and smooth it with your hand. Do not pull it.
+- **Soft tape, in cm.** Round to the nearest 0.5 cm. Add inches for buyers who use them (1 inch = 2.54 cm).
+- **Straight across, edge to edge.** Write "laid flat" so buyers know it is not the all-round number. For waist and chest, you can add the all-round number too (flat x 2).
+- **Stretchy fabric:** measure it relaxed and write "stretchy". Never write a stretched number.
+- **Measure twice.** If the numbers differ, write the smaller one.
+- **Same method every time**, so buyers can compare your items with each other.
+
+### Tops and jackets
+| Measurement | How to measure | Must have? |
+|---|---|---|
+| **Pit to pit** | Straight across the front, from the bottom of one armhole seam to the other | Yes |
+| **Length** | On the back, from the top of the shoulder next to the collar, straight down to the hem | Yes |
+| **Sleeve (normal sleeve)** | From the shoulder seam to the end of the cuff, along the top of the sleeve | Yes, for long sleeves |
+| **Sleeve (raglan sleeve)** | Raglan means the seam runs from the collar to the underarm. Measure from the collar seam at the back of the neck, over the shoulder, to the end of the cuff. Write "sleeve from back of collar". | Yes, for raglan |
+| **Shoulder** | Across the back, from one shoulder seam to the other | Yes, for jackets and blazers |
+| **Hem width** | Straight across the bottom edge | For boxy, cropped or fitted tops |
+
+### Jeans and trousers, with the Fernmoor demo
+Demo: Fernmoor straight leg jeans, label **W30 L32**, 100% cotton, no stretch.
+
+| Measurement | How to measure | Must have? | Demo (cm / in) |
+|---|---|---|---|
+| **Waist** | Straight across the top of the closed waistband, edge to edge | Yes | 39 / 15.4 (all round 78 / 30.7) |
+| **Hip** | Straight across at the bottom of the zip | Yes, for slim and skinny fits | 49 / 19.3 |
+| **Front rise** | From the crotch seam up to the top of the front waistband | Yes | 27 / 10.6 |
+| **Back rise** | From the crotch seam up to the top of the back waistband | Good to have | 37 / 14.6 |
+| **Thigh** | Straight across one leg, 2.5 cm below the crotch seam | Good to have | 29 / 11.4 |
+| **Inseam** | From the crotch seam down the inside leg to the hem | Yes | 80 / 31.5 |
+| **Leg opening** | Straight across the hem of one leg | Yes, for flares, wide and skinny | 17 / 6.7 |
+| **Outseam** | From the top of the waistband down the outside seam to the hem | Good to have | 106 / 41.7 |
+
+The label says L32, but the tape says 31.5 inches. Old jeans are often shrunk or taken up. Trust the tape, and write both. Demo numbers only. Always measure your own item.
+
+### Dresses and skirts
+| Measurement | How to measure | Must have? |
+|---|---|---|
+| **Pit to pit** (dresses) | Same as tops | Yes |
+| **Waist** | Straight across the narrowest part, or along the waist seam. For elastic, write the relaxed number and "elastic". | Yes |
+| **Hip** | Straight across, about 18 cm below the waist | Yes, for fitted styles |
+| **Dress length** | From the top of the shoulder (or the top of the strap) straight down to the hem | Yes |
+| **Skirt length** | From the top of the waistband straight down to the hem, at the middle | Yes |
+| **Slit** | From the top of the slit down to the hem | If it has one |
+
+### Write it in your description
+On both apps, pick the **label size** in the Size field and put the **real measurements** in the description. Use this order: what it is, the measurements, fit and fabric, then any flaws. Measurements near the top get seen without opening the full text.
+
+```
+Fernmoor straight leg jeans, mid blue. Label W30 L32.
+Measurements laid flat (cm / in):
+Waist 39 / 15.4 (all round 78 / 30.7)
+Hip 49 / 19.3
+Front rise 27 / 10.6
+Thigh 29 / 11.4
+Inseam 80 / 31.5
+Leg opening 17 / 6.7
+Straight leg, mid rise. 100% cotton, no stretch.
+Lay a pair you love flat, measure it the same way and compare.
+```
+
+**Add one measurement photo:** taken from above, with the tape across the waist or pit to pit and the numbers in focus. Put it after the front, back and label photos. For the full photo set, see the [Resale clothing photo checklist](#6-resale-clothing-photo-checklist).
+
+### Answer "Will it fit me?" messages
+- **Reply with numbers, not opinions.** "Inseam is 80 cm laid flat."
+- **Ask them to compare** with a piece they own, measured the same way.
+- **Never write "it will fit you".** You do not know their body or how they like clothes to fit.
+- **Keep every message in the app.**
+
+For a ready prompt that writes these replies from your numbers, see [Marketplace replies](https://github.com/legacyroar7-maker/ai-prompts#18-marketplace-replies) in Everyday AI Prompts. For offers and bundles, see [Depop and Vinted offer and bundle message templates](#14-depop-and-vinted-offer-and-bundle-message-templates).
+
+### Quick checklist before you list
+- [ ] Laid flat on a table, buttoned, no folds, not stretched
+- [ ] Every "Yes" measurement for this item type taken, twice
+- [ ] cm and inches written, with "laid flat"
+- [ ] Label size in the Size field, real numbers in the description
+- [ ] Label and tape both written if they disagree
+- [ ] "Stretchy" or "no stretch" written
+- [ ] One measurement photo with readable numbers
+- [ ] Same order as your other listings
+
+### Common mistakes
+- **Pulling the fabric.** A stretched number makes the item look bigger than it is.
+- **Mixing flat and all-round.** "Waist 78" laid flat sounds like a very big pair of jeans. Say which one.
+- **Label size only.** A W30 from one brand or year is not a W30 from another.
+- **No unit.** "Inseam 31" could be cm or inches. Always write both.
+- **Measuring on a hanger or while wearing it.** The numbers change. Lay it flat.
+- **Guessing the fit for the buyer.** Give numbers and let them compare.
+
+Clear measurements help buyers choose the right size. They do not guarantee a sale or stop every return.
 
 ---
 
