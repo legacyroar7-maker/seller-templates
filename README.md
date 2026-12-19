@@ -23,8 +23,9 @@ All examples use a made-up demo brand (Fernmoor). Swap in your own products.
 16. [eBay condition and returns notes for used items](#16-ebay-condition-and-returns-notes-for-used-items)
 17. [Etsy and Shopify gift guide collection checklist](#17-etsy-and-shopify-gift-guide-collection-checklist)
 18. [Vinted and Depop measurement guide for clothing](#18-vinted-and-depop-measurement-guide-for-clothing)
+19. [Shopify and Etsy variant naming checklist](#19-shopify-and-etsy-variant-naming-checklist)
 
-More templates are coming soon: Shopify and Etsy variant naming checklist, Vestiaire Collective listing checklist.
+More templates are coming soon: Vestiaire Collective listing checklist, OLX listing checklist.
 
 ---
 
@@ -1475,6 +1476,97 @@ For a ready prompt that writes these replies from your numbers, see [Marketplace
 - **Guessing the fit for the buyer.** Give numbers and let them compare.
 
 Clear measurements help buyers choose the right size. They do not guarantee a sale or stop every return.
+
+---
+
+## 19. Shopify and Etsy variant naming checklist
+
+**File:** [shopify-etsy-variant-naming-checklist.csv](shopify-etsy-variant-naming-checklist.csv)
+
+Variants are the choices on one product page, like scent, size or colour. Messy names confuse buyers ("Is Seasalt the same as Sea Salt?"), break filters and make stock hard to count. This checklist gives you clean option names, values in the right order, photos that match and a simple SKU pattern. The demo is a soy candle in 3 scents and 2 sizes from the made-up shop Fernmoor.
+
+### How to use it
+1. **Open** the CSV in Google Sheets (File > Import) or Excel.
+2. **Plan first** (part 1): list every combination before you type anything into Shopify or Etsy.
+3. **Go row by row.** Each row says where the field is in Shopify and in Etsy, the rule and a demo.
+4. **Write** your own value in **Your product**, then tick **Done**.
+
+### Limits at a glance
+| | Shopify | Etsy |
+|---|---|---|
+| **Options per product** | Up to 3 (like Colour, Size, Material) | Up to 3 variation types, for physical items |
+| **Combinations** | Up to 2,048 variants. Some older themes and apps show only the first 100. | Capped by Etsy. The cap is lower when price, SKU or stock differ per option. |
+| **Before you start** | Add the product category, so Shopify can suggest matching options | Set the category first, or variations stay locked |
+| **Price** | Each variant has its own price | The price you type for an option is the full price, not an add-on |
+| **Photo per option** | One image per variant | Link photos to the options of one variation |
+
+Limits change. Always follow what your Shopify admin or Etsy listing editor shows.
+
+### Option names: 4 rules
+- **One plain word** buyers know: Colour, Size, Scent, Material, Style. No codes, no jokes.
+- **Use the suggested name** when Shopify or Etsy offers one for your category. Ready-made names can feed filters and colour swatches.
+- **Same spelling shop-wide.** Colour or Color, never both.
+- **Do not repeat the name in the value.** The value is "Fig Leaf", not "Scent: Fig Leaf".
+
+### Option values: 7 rules
+| Rule | Weak | Clear |
+|---|---|---|
+| **One name per thing**, the same in the variant, photo, alt text, description and SKU | Seasalt, Sea-Salt, Ocean | Sea Salt |
+| **Name matches the photo.** For colours, put the plain colour word in. | Morning Meadow | Sage Green |
+| **Same style for all values** | FIG LEAF, sea salt, Cedarwood | Fig Leaf, Sea Salt, Cedarwood |
+| **Sizes with units**, number, space, unit | Small, 400g, Large one | 200 g, 400 g |
+| **No price, stock or sale words** | 400 g BIG SAVE, Sea Salt (sold out) | 400 g |
+| **Short**, under about 20 characters, so it fits a phone button | Cedarwood and Smoked Amber Large Jar | Cedarwood |
+| **Spot near twins** | Grey and Gray, Navy and Navy Blue | One of each |
+
+### Order: what buyers see first
+- **Option order:** the option that changes the look goes first (colour, scent, style), then size.
+- **Value order:** sizes small to large. Colours in one fixed order that you use on every product.
+- **First value:** put an in-stock choice first. It is often the one buyers see first.
+
+### Demo: Fernmoor soy candle, 3 scents x 2 sizes
+| Scent | Size | Price (demo) | SKU | Photo file name |
+|---|---|---|---|---|
+| Fig Leaf | 200 g | 18.00 | FM-CNDL-FIG-200 | fernmoor-fig-leaf-soy-candle-200g.jpg |
+| Fig Leaf | 400 g | 28.00 | FM-CNDL-FIG-400 | fernmoor-fig-leaf-soy-candle-400g.jpg |
+| Sea Salt | 200 g | 18.00 | FM-CNDL-SEA-200 | fernmoor-sea-salt-soy-candle-200g.jpg |
+| Sea Salt | 400 g | 28.00 | FM-CNDL-SEA-400 | fernmoor-sea-salt-soy-candle-400g.jpg |
+| Cedarwood | 200 g | 18.00 | FM-CNDL-CED-200 | fernmoor-cedarwood-soy-candle-200g.jpg |
+| Cedarwood | 400 g | 28.00 | FM-CNDL-CED-400 | fernmoor-cedarwood-soy-candle-400g.jpg |
+
+Option 1 is **Scent**, option 2 is **Size**. Made-up shop and prices. Use your own.
+
+### A simple SKU pattern
+**BRAND-PRODUCT-OPTION1-OPTION2**, for example `FM-CNDL-FIG-200`.
+- **Capitals, numbers and dashes only.** No spaces, slashes or dots.
+- **Short codes that never change.** FIG always means Fig Leaf. Keep a code list in your sheet.
+- **Start with letters.** Sheets and Excel drop leading zeros in all-number SKUs (00123 becomes 123).
+- **Avoid the letter O next to numbers.** It looks like a zero.
+- **Never reuse a SKU.** One SKU belongs to one variant forever.
+
+For clean photo file names, try the free Image file name maker in [Shop Tools](https://github.com/legacyroar7-maker/shop-tools). For the CSV columns (Option1 name, Option1 value), see the [Shopify product CSV import template](#1-shopify-product-csv-import-template).
+
+### Quick checklist before you publish
+- [ ] Every combination listed, the ones you do not sell removed or hidden
+- [ ] Plain option names, the same spelling on every product
+- [ ] Values in one style, with units, no sale or stock words
+- [ ] No near twins (Grey and Gray)
+- [ ] Look option first, size second, sizes small to large
+- [ ] One photo per look, linked to its option
+- [ ] Every variant has a unique SKU in the same pattern
+- [ ] Tapped every option on a phone: photo, price and stock change
+
+For the full product page check, see [Shopify product page checklist before you go live](#11-shopify-product-page-checklist-before-you-go-live).
+
+### Common mistakes
+- **Fancy names only.** "Morning Meadow" tells a buyer nothing. Add the plain colour.
+- **A new product for every colour** when only the colour changes. Use variants, so reviews and stock stay in one place.
+- **Sizes out of order** (Large, Small, Medium). Buyers scan from small to large.
+- **Different spellings across products.** Filters then show two choices for one thing.
+- **Price in the value name** ("400 g +10"). When the price changes, the name is wrong.
+- **SKUs made up on the day.** No pattern means no one can read them later.
+
+Clear variant names help buyers choose, and help search engines and AI tools read your product facts (SEO and AEO). They do not guarantee rankings or sales.
 
 ---
 
