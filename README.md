@@ -24,8 +24,9 @@ All examples use a made-up demo brand (Fernmoor). Swap in your own products.
 17. [Etsy and Shopify gift guide collection checklist](#17-etsy-and-shopify-gift-guide-collection-checklist)
 18. [Vinted and Depop measurement guide for clothing](#18-vinted-and-depop-measurement-guide-for-clothing)
 19. [Shopify and Etsy variant naming checklist](#19-shopify-and-etsy-variant-naming-checklist)
+20. [Vestiaire Collective listing checklist](#20-vestiaire-collective-listing-checklist)
 
-More templates are coming soon: Vestiaire Collective listing checklist, OLX listing checklist.
+More templates are coming soon: OLX listing checklist.
 
 ---
 
@@ -1567,6 +1568,131 @@ For the full product page check, see [Shopify product page checklist before you 
 - **SKUs made up on the day.** No pattern means no one can read them later.
 
 Clear variant names help buyers choose, and help search engines and AI tools read your product facts (SEO and AEO). They do not guarantee rankings or sales.
+
+---
+
+## 20. Vestiaire Collective listing checklist
+
+**File:** [vestiaire-collective-listing-checklist.csv](vestiaire-collective-listing-checklist.csv)
+
+Vestiaire Collective is stricter than Vinted or Depop. A team reviews your listing before buyers see it, and sold items can be checked against your listing before they reach the buyer. A listing with weak photos, the wrong condition or no proof of origin can be turned down, or the sale can be cancelled. This checklist walks you through photos, condition, measurements, proof of origin, description and price. The demo is a leather shoulder bag from the made-up brand Fernmoor.
+
+### How to use it
+1. **Open** the CSV in Google Sheets (File > Import) or Excel.
+2. **Do part 1 first.** Check the brand is accepted and find your proof before you take photos.
+3. **Go row by row.** Each row says where it goes in the listing form, the rule and a demo.
+4. **Write** your own answer in **Your item**, then tick **Done**.
+
+### How Vestiaire is different
+| | What it means for you |
+|---|---|
+| **Accepted brands only** | Search your brand in the form first. If it is not on the list, sell the item somewhere else. |
+| **Review before it goes live** | Usually within a day or two. Watch your email in case they ask for more photos or proof. |
+| **Your own photos only** | No stock photos, no AI-made or AI-edited photos. The form tells you which shots it needs, in which order. |
+| **Little editing after it goes live** | You can mainly lower the price. Check everything before you submit. |
+| **Checks after the sale** | Authentication and quality control compare the item with your photos and text. Flaws you showed or wrote are fine. Flaws you hid are not. |
+| **Ship on time** | You get a set number of days to ship (7 at the time of writing), or the sale is cancelled. |
+
+Rules and fees change and differ by country. Always follow what your Vestiaire listing form and help centre show.
+
+### Photos: what the form asks for
+- **Photo 1:** the whole item, front on, on a plain light background, in daylight. Not worn, not on a mannequin, no hands or props. This photo is cropped for the shop grid.
+- **At least 3 photos, better 5 or more.** Add back, sides and base for a full view.
+- **Brand label** in a sharp close-up, plus anything that helps prove it is real.
+- **One close-up for every flaw.**
+- **JPEG or PNG, under 10 MB.** No filters, no text on photos.
+
+| Item type | Close-ups to add |
+|---|---|
+| **Bags and small leather goods** | Material, outer logo, inner label, serial or date code, metal engravings, zip, lining |
+| **Clothing and scarves** | Outer label, inner label, fabric label, size label, engraved zips or buttons |
+| **Shoes** | Insole logo, outsole logo, size stamp, serial number if there is one, buckle engravings |
+| **Jewellery** | Logo engraving, hallmarks, material, "Made in" mark, serial number, stone settings, clasp |
+| **Watches** | Whole watch, dial, both sides, back, buckle and its marks, case, papers |
+
+For light, background and flaw shots, see the [resale clothing photo checklist](#6-resale-clothing-photo-checklist).
+
+### Condition: pick the honest grade
+| Grade on Vestiaire | In plain words | Demo |
+|---|---|---|
+| **Never worn, with tag** | New, never used, original tag still on | - |
+| **Never worn** | New, never used, tag removed | - |
+| **Very good condition** | Used, light signs of wear you have to look for | Fernmoor bag: light scuff on one base corner, small pen mark in the lining |
+| **Good condition** | Used, wear you can see, still fine to use | - |
+| **Fair condition** | Clearly used, bigger flaws, all shown and described | - |
+
+The plain words above are a guide. Read Vestiaire's own condition guide before you pick.
+- **Unsure? Pick the lower grade.** Then photograph and describe every flaw.
+- **Hygiene problems** (smells, stains inside, residue) cancel the sale.
+- **Lingerie and swimwear** have stricter condition rules. Check before you list.
+
+### Measurements
+| Item | What to measure | Demo (made up) |
+|---|---|---|
+| **Bag height** | Bag closed, on a flat table. Highest part, without handles. | 22 cm / 8.7 in |
+| **Bag width** | Bag closed. Width of the base. | 28 cm / 11.0 in |
+| **Bag depth** | Bag on its side. Widest part, front to back. Leave out outer pockets. | 9 cm / 3.5 in |
+| **Strap drop** | Top of the strap to the top of the bag, strap at its longest. | 52 cm / 20.5 in |
+| **Clothing** | Size label + flat measurements | See the [measurement guide](#18-vinted-and-depop-measurement-guide-for-clothing) |
+| **Shoes** | Size from the stamp + insole length | - |
+
+Quality control allows a small margin, but write what you measured. Do not round to make the item sound bigger or smaller.
+
+### Proof of origin
+**What helps most:**
+- Receipt or invoice from the shop
+- Certificate or authenticity card from the brand
+- A clear photo of the serial or date code
+- If the brand changed or repaired the item, the brand's paper for it
+
+Only papers from the brand itself prove an item is real. Other papers still help.
+
+**No proof?** Say where and when you bought it: the shop or website, city, year, gift or outlet. Never make up a receipt.
+
+**Before you upload:** cover your card number, home address and phone number. Keep the shop name, date, item and price easy to read.
+
+### Description: 5 parts
+1. **What it is:** brand, model, material, colour.
+2. **Where it came from:** where and when you bought it.
+3. **Condition:** the grade, then every flaw with its photo number.
+4. **Measurements:** in cm and inches.
+5. **What is included:** dust bag, box, strap, card. Only what you send.
+
+**Demo (made-up brand):**
+> Fernmoor Hollis shoulder bag in camel calf leather with gold-tone hardware. Bought new in March 2023 from the Fernmoor shop, receipt added in the proof of origin step. Very good condition: light scuff on the front left base corner (photo 9) and a small pen mark inside the lining (photo 10). Height 22 cm / 8.7 in, width 28 cm / 11.0 in, depth 9 cm / 3.5 in, strap drop 52 cm / 20.5 in. Comes with the dust bag. No box.
+
+### Price from similar items
+1. **Search** the same brand, model, material, size and condition.
+2. **Note 3 to 5 matches.** Sold prices beat asking prices. Use them where you can see them.
+3. **Compare** with the price Vestiaire suggests in the form.
+4. **Read the fee and payout** the form shows before you publish. Fees change and differ by country.
+5. **Know your lowest yes** before you list, so offers are easy to answer.
+
+Demo (made-up numbers): 3 similar Hollis bags at 340, 365 and 390 EUR. Listed at 365 EUR, lowest yes 330 EUR. On a live listing you can usually lower the price, not raise it, so do not start too low.
+
+### Quick checklist before you submit
+- [ ] Brand is on Vestiaire's accepted list
+- [ ] Item clean, pockets empty, nothing smells
+- [ ] Photo 1: whole item, front on, plain background, not worn
+- [ ] Brand label, inner label and serial or date code photographed
+- [ ] One close-up for every flaw
+- [ ] Own photos only: no stock, no AI edits, no filters
+- [ ] Honest condition grade (lower one if unsure)
+- [ ] Measurements in cm and inches
+- [ ] Proof of origin uploaded with private details covered, or where and when you bought it written down
+- [ ] Description in 5 parts, flaws linked to photo numbers
+- [ ] Price checked against 3 to 5 similar items and the payout read
+
+### Common mistakes
+- **Photo 1 worn or on a mannequin.** The main photo must show the item alone.
+- **"Very good" with a hidden flaw.** If quality control finds it, the sale can be cancelled.
+- **Stock or edited photos.** The listing gets turned down.
+- **Serial code not photographed.** The review asks for more, and the listing waits.
+- **Receipt with your full card number or address.** Cover private details first.
+- **Typos found after it goes live.** You can change very little, so read it twice.
+- **Listing a brand Vestiaire does not accept.** Check the list before you shoot.
+
+Clear, honest listings help buyers trust you and help search engines and AI tools read your item facts (SEO and AEO). They do not guarantee a sale, a price or approval.
 
 ---
 
